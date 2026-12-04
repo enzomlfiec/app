@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">CadastroProdutos</string>
+    <string name="titulo_cadastro">Cadastro de Produtos</string>
+    <string name="hint_nome">Nome do produto</string>
+    <string name="hint_preco">Preço</string>
+    <string name="check_promocao">Produto em promoção</string>
+    <string name="hint_desconto">Desconto (%)</string>
+    <string name="btn_cadastrar">Cadastrar</string>
+    <string name="hint_busca">Buscar por nome</string>
+    <string name="btn_buscar">Buscar</string>
+    <string name="btn_ver_detalhe">Ver último produto</string>
+    <string name="titulo_detalhe">Detalhes do Produto</string>
+    <string name="btn_excluir">Excluir</string>
+    <string name="btn_voltar">Voltar</string>
+</resources>
